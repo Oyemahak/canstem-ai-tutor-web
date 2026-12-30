@@ -1,10 +1,10 @@
 # canstem-ai-tutor-web
 
-Voice-first AI Tutor web app for CanSTEM students (testing scaffold).
-This repo contains the frontend (Next.js) UI: login page, student dashboard, course tutor page, and admin pages.
+Early notes on the web app's structure. See the [main README](../README.md) for the current overview.
 
-> Note: This version runs fully in "mock mode" (no real OpenAI calls).  
-> Later, you’ll connect it to `canstem-ai-tutor-api` and enable real AI + RAG.
+This repo contains the frontend (Next.js) UI: login page, student dashboard, course tutor page, teacher page, and admin page.
+
+> Note: The first scaffold ran in "mock mode". The current code calls the separate private API (`canstem-ai-tutor-api`) for sign-in, course data, course-file answers, and live voice through the OpenAI Realtime API. It is a prototype, not a live school system.
 
 ---
 
@@ -16,11 +16,12 @@ This repo contains the frontend (Next.js) UI: login page, student dashboard, cou
 
 ---
 
-## Features (Scaffold)
-- Auth pages (UI scaffold)
+## Features
+- Login page (sign-in through the API)
 - Student dashboard (course cards)
 - Tutor page
-  - Voice UI (mic button + transcript + send)
+  - Voice UI (live voice over WebRTC, plus mic button + transcript + send)
   - Chat UI (messages)
   - Auto-read answer toggle (browser TTS)
-- Admin pages scaffold (courses/uploads/users)
+- Teacher page (assigned courses, students, uploads)
+- Admin page (courses, uploads, users, enrollments)
